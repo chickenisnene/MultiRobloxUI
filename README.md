@@ -4,7 +4,13 @@ A small Windows app that lets you keep several Roblox windows open at once.
 
 ![MultiRobloxUI window](screenshot.png)
 
-## Build
+## Download
+
+**[Download MultiRobloxUI.exe](https://github.com/chickenisnene/MultiRobloxUI/releases/latest/download/MultiRobloxUI.exe)**
+
+One file, no installation, for Windows 10 and 11. The exe is unsigned, so Windows may show a warning the first time you run it.
+
+## Build it yourself
 
 Nothing to install: it uses the C# compiler that ships with Windows (.NET Framework 4). In PowerShell, from this folder:
 
@@ -12,7 +18,7 @@ Nothing to install: it uses the C# compiler that ships with Windows (.NET Framew
 powershell -ExecutionPolicy Bypass -File build.ps1
 ```
 
-This creates `MultiRobloxUI.exe`. The exe is unsigned, so Windows may show a warning.
+This creates `MultiRobloxUI.exe`.
 
 ## Use
 
